@@ -1,0 +1,12 @@
+torch>=2.2
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+wfdb
+tqdm
+pytest
+gradio>=4
+jupyter
+nbconvert

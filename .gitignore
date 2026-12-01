@@ -1,0 +1,29 @@
+.venv/
+data/
+checkpoints/
+exports/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+results/preds/
+.gradio/
+# personal study material (kept locally, not published)
+LEARN.md
+INTERVIEW.md
+OUTREACH.md
+RESUME.md
+docs/learn_part*.md
+docs/interview_conceptual.md
+docs/outreach_draft.md
+docs/report_related_work.md
+docs/templates/LEARN.md
+docs/templates/INTERVIEW.md
+docs/templates/OUTREACH.md
+docs/templates/RESUME.md
+results/demo_server_log.txt
+# logs and scratch
+results/*_log*.txt
+scripts/.missing_ptbxl.cfg
+scripts/queue_after_current.sh

@@ -1,0 +1,35 @@
+{
+  "records_total": 21799,
+  "records_with_superclass": 21388,
+  "dropped_no_superclass": 411,
+  "n_train": 17084,
+  "n_val": 2146,
+  "n_test": 2158,
+  "patients_train": 14823,
+  "patients_val": 1917,
+  "patients_test": 1877,
+  "overlap_train_val": 0,
+  "overlap_train_test": 0,
+  "overlap_val_test": 0,
+  "prevalence_train": {
+    "NORM": 7596,
+    "MI": 4379,
+    "STTC": 4186,
+    "CD": 3907,
+    "HYP": 2119
+  },
+  "prevalence_val": {
+    "NORM": 955,
+    "MI": 540,
+    "STTC": 528,
+    "CD": 495,
+    "HYP": 268
+  },
+  "prevalence_test": {
+    "NORM": 963,
+    "MI": 550,
+    "STTC": 521,
+    "CD": 496,
+    "HYP": 262
+  }
+}
