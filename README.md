@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/rigel08/ecg-wearable-diagnosis/actions/workflows/tests.yml/badge.svg)](https://github.com/rigel08/ecg-wearable-diagnosis/actions/workflows/tests.yml)
 
+**[▶ Try it live](https://rigel08.github.io/portfolio-site/demos/ecg/)**: all three lead settings (12 leads, 2 leads, Lead I) run in your browser, so no ECG is uploaded.
+
 **Can a smartwatch replace a hospital ECG?** For five diagnostic categories on 21,388 PTB-XL ECGs:
 a network trained on **Lead I alone**, the lead a smartwatch records, reaches macro AUROC
 **0.839** against **0.930** with all 12 leads.
