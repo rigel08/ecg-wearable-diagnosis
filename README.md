@@ -15,6 +15,8 @@ hospital model simply handed a watch recording collapses to 0.571.
 
 ![Which diagnoses survive the move to a watch](results/figures/watch_conditions.png)
 
+![Demo: the same ECG read with all leads and then with Lead I only, as a smartwatch records it](assets/demo.gif)
+
 > Research project, **not for clinical use**. Every number in this README is generated from
 > `results/*.json`. A test fails if one is not.
 
