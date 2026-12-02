@@ -15,4 +15,4 @@ jobs:
           # same pinned versions as requirements-lock.txt, without the demo and notebook tools
           grep -E "^(numpy|pandas|scipy|scikit-learn|matplotlib|wfdb|tqdm|pytest)==" requirements-lock.txt | xargs pip install
       - name: Run unit tests (no data download)
-        run: pytest -q
+        run: python -m pytest -q
