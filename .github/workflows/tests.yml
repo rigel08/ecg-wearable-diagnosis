@@ -1,0 +1,18 @@
+name: tests
+on: [push, pull_request]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install CPU-only PyTorch and the project's dependencies
+        run: |
+          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          # same pinned versions as requirements-lock.txt, without the demo and notebook tools
+          grep -E "^(numpy|pandas|scipy|scikit-learn|matplotlib|wfdb|tqdm|pytest)==" requirements-lock.txt | xargs pip install
+      - name: Run unit tests (no data download)
+        run: pytest -q

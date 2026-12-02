@@ -1,5 +1,7 @@
 # Twelve to One: how much of a hospital ECG survives on a smartwatch?
 
+[![tests](https://github.com/rigel08/ecg-wearable-diagnosis/actions/workflows/tests.yml/badge.svg)](https://github.com/rigel08/ecg-wearable-diagnosis/actions/workflows/tests.yml)
+
 **Can a smartwatch replace a hospital ECG?** For five diagnostic categories on 21,388 PTB-XL ECGs:
 a network trained on **Lead I alone**, the lead a smartwatch records, reaches macro AUROC
 **0.839** against **0.930** with all 12 leads.
